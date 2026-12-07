@@ -1,0 +1,11 @@
+{
+  "_instructions": "Copy this file to purchased_numbers.json, then replace or remove the example. Each entry needs ticket_id, purchase_date (YYYY-MM-DD), numbers, and powerball. Use powerball 99 to represent a PowerHit (all possible Powerballs). The number count selects the historical game format: 5 numbers from 1-45 + Powerball 1-45, 6 from 1-40 + Powerball 1-20, 7 from 1-35 + Powerball 1-20, or 8 from 1-35 for a System 8 (eight 7-number combinations) + Powerball 1-20. Each ticket is checked against draws on or after its purchase date, using the same draw format.",
+  "tickets": [
+    {
+      "ticket_id": "example-replace-this",
+      "purchase_date": "2026-12-01",
+      "numbers": [1, 2, 5, 8, 10, 21, 33],
+      "powerball": 15
+    }
+  ]
+}
