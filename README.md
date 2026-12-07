@@ -16,7 +16,7 @@ Edit `purchased_numbers.json`, or copy
 `purchased_numbers.template.json` to get an example entry. Then run:
 
 ```powershell
-python .\powerball_results.py check
+python3 powerball_results.py check
 ```
 
 By default, the script reads `purchased_numbers.json` and
@@ -24,7 +24,7 @@ By default, the script reads `purchased_numbers.json` and
 report as JSON to standard output. To save the report or use other files:
 
 ```powershell
-python .\powerball_results.py check --tickets purchased_numbers.json --results powerball_results_1996-2026.json --output results.json
+python3 powerball_results.py check --tickets purchased_numbers.json --results powerball_results_1996-2026.json --output results.json
 ```
 
 Each winning result includes the ticket ID, purchase and draw dates, draw
@@ -90,6 +90,7 @@ python .\powerball_results.py check --tickets purchased_numbers.json --results p
 - `purchased_numbers.json` — purchased game entries.
 - `purchased_numbers.template.json` — sample purchase-file structure.
 - `powerball_results_1996-2026.json` — historical draw archive.
+- `powerball_results_2018-2026.json` — historical draw archive in modern draw format 7 of 35 main balls, 1 of 20 powerballs.
 - `powerball_2026_results.json` — 2026 draw results.
 - `powerball_results.py` — Python results downloader and ticket checker.
 - `powerball_check.py` — compatibility command for checking tickets.
