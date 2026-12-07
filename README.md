@@ -73,7 +73,7 @@ combinations.
 Use the Python script to fetch results for a year range from SmartLottos:
 
 ```powershell
-python .\powerball_results.py download --start-year 1996 --end-year 2026 --output powerball_results_1996-2026.json
+python3 powerball_results.py download --start-year 1996 --end-year 2026 --output powerball_results_1996-2026.json
 ```
 
 The year range must be between 1996 and 2026. The output JSON includes draw
@@ -82,7 +82,7 @@ dates, main numbers, Powerball numbers, and the format for each draw.
 The checker can also use custom input paths:
 
 ```powershell
-python .\powerball_results.py check --tickets purchased_numbers.json --results powerball_results_1996-2026.json
+python3 powerball_results.py check --tickets purchased_numbers.json --results powerball_results_1996-2026.json
 ```
 
 ## Data files
